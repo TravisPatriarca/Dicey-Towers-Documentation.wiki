@@ -3,7 +3,7 @@ This will show how wave data is stored
 # Enemy object
 ```
 "enemy" {
-  "index": string,
+  "index": object,
   "type": enum,
   "delay": integer,
   "path": real,
