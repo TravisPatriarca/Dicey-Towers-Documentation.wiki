@@ -2,7 +2,7 @@
 | --- | --- |
 | ENEMY_SPAWN_LIST | store all enemy object index (not bosses) |
 
-## Generating possible enemy
+## Generating possible enemies
 Pseudo code
 ```
 create a list for possible enemies
