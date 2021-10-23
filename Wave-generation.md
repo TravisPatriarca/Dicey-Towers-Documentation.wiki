@@ -6,5 +6,5 @@
 Pseudo code
 ```
 function (healthpool)
-&nbsp;test
+&nbsp; test
 ```
