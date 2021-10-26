@@ -34,8 +34,8 @@ level {
 ```
 ```
 board {
-    xCell: integer,                              //Number of x cells
-    yCell: integer,                              //Number of y cells
+    xCells: integer,                             //Number of x cells
+    yCells: integer,                             //Number of y cells
     xPos: integer,                               //Board x position
     yPos: integer,                               //Board y position
     range: object,                               //Board range
