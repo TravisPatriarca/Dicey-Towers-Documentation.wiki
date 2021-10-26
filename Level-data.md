@@ -1,6 +1,6 @@
 ## Level Object
 
-Access level data using global.level[? uuid].
+Access level data using global.level[? uuid]. <br />
 global.currentLevel contains the current level uuid.
 
 
