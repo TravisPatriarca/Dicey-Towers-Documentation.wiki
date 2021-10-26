@@ -1,5 +1,5 @@
 ## Level Object
-`
+```
 level {
     uuid: string,
     name: string,
@@ -11,16 +11,15 @@ level {
     lightScale: integer,
     isTutorial: boolean,
 }
-`
-`
+```
+```
 board {
     xCell: integer,
     yCell: integer,
     range: object,
 }
-
-`
-`
+```
+```
 range {
     rangeX: integer,
     rangeY: integer,
@@ -28,4 +27,4 @@ range {
     rangeHeight: integer,
     col: rgb,
 }
-`
+```
