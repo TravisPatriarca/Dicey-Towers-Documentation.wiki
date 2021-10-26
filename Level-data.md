@@ -39,21 +39,25 @@ board {
     xPos: integer,                               //Board x position
     yPos: integer,                               //Board y position
     range: object,                               //Board range
+    positionGrid: grid,                          //A grid of all board position
+    towerGrid: grid,                             //A grid of all board towers
+    dropTowerPosList: list,                      //A list of drop tower positions
+    enemyList: list,                             //A list of enemies within board range
 }
 ```
 ```
 range {
-    rangeX: integer,                              //X origin
-    rangeY: integer,                              //Y origin
-    rangeWidth: integer,                          //Width
-    rangeHeight: integer,                         //Height
-    col: rgb,                                     //Range colour (optional)
+    rangeX: integer,                             //X origin
+    rangeY: integer,                             //Y origin
+    rangeWidth: integer,                         //Width
+    rangeHeight: integer,                        //Height
+    col: rgb,                                    //Range colour (optional)
 }
 ```
 ```
 stats {
-    enemiesKilled: integer,                       //Amount of enemies killed
-    shotsFired: integer,                          //Amount of shots fired
-    moneyEarned: integer,                         //Amount of money earned
+    enemiesKilled: integer,                      //Amount of enemies killed
+    shotsFired: integer,                         //Amount of shots fired
+    moneyEarned: integer,                        //Amount of money earned
 }
 ```
