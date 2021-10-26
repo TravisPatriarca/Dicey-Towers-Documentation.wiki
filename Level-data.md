@@ -1,4 +1,9 @@
 ## Level Object
+
+Access level data using global.level[? uuid].
+global.currentLevel contains the current level uuid.
+
+
 ```
 level {
     uuid: string,                               //Unique id
