@@ -39,10 +39,16 @@ board {
     xPos: integer,                               //Board x position
     yPos: integer,                               //Board y position
     range: object,                               //Board range
-    positionGrid: grid,                          //A grid of all board position
+    positionGrid: grid[coords],                  //A grid of all board position
     towerGrid: grid,                             //A grid of all board towers
     dropTowerPosList: list,                      //A list of drop tower positions
     enemyList: list,                             //A list of enemies within board range
+}
+```
+```
+coords {
+    xPos: float,                                 //X position
+    yPos: float,                                 //Y position
 }
 ```
 ```
