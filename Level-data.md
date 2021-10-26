@@ -10,6 +10,21 @@ level {
     boards: array[board],                       //Array of board structs
     lightScale: integer,                        //Scale of the light
     isTutorial: boolean,                        //Is it a tutorial level
+    waveData: array,                            //Data for spawning waves
+    options: map,                               //Map of level settings
+    enemySaveData: JSON,                        //Save data for enemy locations, health, type, ect
+    boardSaveData JSON,                         //Save data for board towers, obstacles, types, ect
+    health: integer,                            //Level health
+    money: integer,                             //Level money
+    rollCost: integer,                          //Roll cost
+    bombCost: integer,                          //Bomb cost
+    wave: integer,                              //Current wave
+    index: integer,                             //Current wave index
+    waveTimer: float,                           //Current wave timer value
+    wavePause: boolean,                         //Is wave paused
+    gameSave: boolean,                          //Is this level saved
+    saveTime
+    stats: struct,                              //Struct containing level stats
 }
 ```
 ```
@@ -28,5 +43,12 @@ range {
     rangeWidth: integer,                          //Width
     rangeHeight: integer,                         //Height
     col: rgb,                                     //Range colour (optional)
+}
+```
+```
+stats {
+    enemiesKilled: integer,                       //Amount of enemies killed
+    shotsFired: integer,                          //Amount of shots fired
+    moneyEarned: integer,                         //Amount of money earned
 }
 ```
