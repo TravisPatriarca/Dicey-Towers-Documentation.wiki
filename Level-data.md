@@ -13,7 +13,7 @@ level {
     data: , //deprecated                        //Wave data file
     paths: array[real],                         //Array of paths
     boards: array[board],                       //Array of board structs
-    lightScale: integer,                        //Scale of the light
+    lights: array[lights],                      //Array of light structs
     isTutorial: boolean,                        //Is it a tutorial level
     waveData: array,                            //Data for spawning waves
     options: map,                               //Map of level settings
